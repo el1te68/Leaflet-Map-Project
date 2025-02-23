@@ -5,3 +5,9 @@ $database_config = (object)[
     'pass' => '',
     'db' => '7map'
 ];
+
+
+$admins = [
+    "admin" => "admin",
+    "user" => "admin",
+];

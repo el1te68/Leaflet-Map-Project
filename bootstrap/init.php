@@ -1,4 +1,5 @@
-<?php
+<?php session_start();
+
 include "constants.php";
 include BASE_PATH . "bootstrap/config.php";
 include BASE_PATH . "library/helpers.php";
@@ -9,3 +10,7 @@ try {
     diePage('Connection failed: ' . $e->getMessage());
 }
 
+include BASE_PATH."library/users.php";
+include BASE_PATH."library/locations.php";
+
+?>
