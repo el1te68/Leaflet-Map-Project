@@ -2,6 +2,7 @@
 
 include "constants.php";
 include BASE_PATH . "bootstrap/config.php";
+include BASE_PATH . "vendor/autoload.php";
 include BASE_PATH . "library/helpers.php";
 
 try {
