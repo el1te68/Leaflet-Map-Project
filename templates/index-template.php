@@ -5,11 +5,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>7Map</title>
-    <link href="favicon.png" rel="shortcut icon" type="images/png">
-    <link rel="stylesheet" href="assets/css/styles.css" />
+    <link href="favicon.png" rel="shortcut icon" type="image/png">
 
-    <link rel="stylesheet" href="assets/css/leafletjs.css" />
-    <script src="assets/js/leafletjs.js"></script>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 </head>
 
 <body>
@@ -70,6 +70,11 @@
 
     <script src="assets/js/jquery.js"></script>
     <script src="assets/js/script.js"></script>
+    <script>
+        <?php if ($location): ?>
+            L.marker([<?= $location->lat?>, <?= $location->lng?>]).addTo(map).bindPopup("<?=$location->title?>").openPopup();
+        <?php endif; ?>
+    </script>
 </body>
 
 </html>
