@@ -18,7 +18,7 @@
             <div class="search-box">
                 <input type="text" id="search" placeholder="دنبال کجا می گردی؟" autocomplete="off">
                 <div class="clear"></div>
-                <div class="search-results" style="display:none"></div>
+                <div class="search-results"></div>
             </div>
         </div>
         <div class="mapContainer">
@@ -72,8 +72,28 @@
     <script src="assets/js/script.js"></script>
     <script>
         <?php if ($location): ?>
-            L.marker([<?= $location->lat?>, <?= $location->lng?>]).addTo(map).bindPopup("<?=$location->title?>").openPopup();
+            L.marker([<?= $location->lat ?>, <?= $location->lng ?>]).addTo(map).bindPopup("<?= $location->title ?>").openPopup();
         <?php endif; ?>
+
+        $(document).ready(function() {
+            $("img.currentLoc").click(function() {
+                locate();
+            });
+            $('#search').keyup(function(e) {
+                const search = $(this);
+                const searchResult =  $(".search-results");
+                $.ajax({
+                    url: "<?= BASE_URL . '/process/search.php' ?>",
+                    method: "POST",
+                    data: {
+                        search: search.val(),
+                    },
+                    success: function(response) {
+                        searchResult.slideDown().html(response);
+                    }
+                });
+            });
+        });
     </script>
 </body>
 

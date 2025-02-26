@@ -8,9 +8,13 @@ function insertLocation($data) {
     return $stmt->rowCount();
 }
 
-function getLocations($params){
-    global $pdo;
-    $condition = isset($params["status"]) ? "where verified = {$params['status']}" : "";
+function getLocations($params = []){
+    global $pdo; $condition = "";
+    if (isset($params["status"])) {
+        $condition = "where verified = {$params['status']}";
+    }else if (isset($params['keyword'])) {
+        $condition = " WHERE verified = 1 and title like '%{$params['keyword']}%'";
+    }
     $query = "SELECT * FROM locations $condition";
     $stmt = $pdo -> prepare($query);
     $stmt -> execute();
