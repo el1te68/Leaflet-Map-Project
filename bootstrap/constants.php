@@ -1,7 +1,7 @@
 <?php
-define('SITE_TITLE','Live Location');
-define('BASE_URL','http://localhost/Location/');
-define('BASE_PATH','C:/xampp/htdocs/7Learn.php/Location/');
+define('SITE_TITLE','Leaflet');
+define('BASE_URL','http://localhost/github/Location/');
+define('BASE_PATH','C:/xampp/htdocs/7Learn.php/github/Location/');
 
 const locationTypes = [
     0 => "عمومی",

@@ -107,7 +107,7 @@ use Hekmatinasser\Verta\Verta; ?>
 
 <body>
     <div class="main-panel">
-        <h1>پنل مدیریت <span style="color:#007bec">سون مپ</span></h1>
+        <h1>پنل مدیریت <span style="color:#007bec">Leaflet</span></h1>
         <div class="box">
             <a class="statusToggle" href="<?= BASE_URL ?>" target="_blank">🏠</a>
             <a class="statusToggle all" href="?">همه</a>

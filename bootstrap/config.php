@@ -3,7 +3,7 @@ $database_config = (object)[
     'host' => 'localhost',
     'user' => 'root',
     'pass' => '',
-    'db' => '7map'
+    'db' => 'github_leaflet'
 ];
 
 

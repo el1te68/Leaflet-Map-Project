@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>7Map</title>
+    <title>Leaflet</title>
     <link href="favicon.png" rel="shortcut icon" type="image/png">
 
     <link rel="stylesheet" href="assets/css/styles.css" />
@@ -43,7 +43,7 @@
                     <div class="field-row">
                         <div class="field-title">نام مکان</div>
                         <div class="field-content">
-                            <input type="text" name="title" id='l-title' placeholder="مثلا: دفتر مرکزی سون لرن">
+                            <input type="text" name="title" id='l-title' placeholder="مثلا: میدان ساعت تبریز">
                         </div>
                     </div>
                     <div class="field-row">
